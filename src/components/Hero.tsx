@@ -48,9 +48,9 @@ const Hero = () => {
             <div className="absolute -top-6 -right-6 w-20 h-20 bg-portfolio-purple p-4 rounded-full shadow-lg flex items-center justify-center animate-fade-in" style={{ animationDelay: "0.5s" }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M20 16V7C20 5.89543 19.1046 5 18 5H6C4.89543 5 4 5.89543 4 7V16H20Z" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M2 19H22" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M12 8V13" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M9 11L12 13L15 11" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M2 19H22" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+                <path d="M12 8V13" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+                <path d="M9 11L12 13L15 11" stroke="white" strokeWidth="2" strokeLinecap="round"/>
               </svg>
             </div>
           </div>
