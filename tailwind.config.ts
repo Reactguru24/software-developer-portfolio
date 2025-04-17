@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,7 +62,14 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+        portfolio: {
+          'blue': '#1A1F2C',
+          'purple': '#9b87f5',
+          'darkpurple': '#7E69AB',
+          'gray': '#8E9196',
+          'orange': '#F97316',
+        }
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -84,11 +92,41 @@ export default {
 					to: {
 						height: '0'
 					}
-				}
+				},
+        'fade-in': {
+					'0%': {
+						opacity: '0',
+						transform: 'translateY(10px)'
+					},
+					'100%': {
+						opacity: '1',
+						transform: 'translateY(0)'
+					}
+				},
+        'slide-in-right': {
+          '0%': { transform: 'translateX(100%)' },
+          '100%': { transform: 'translateX(0)' }
+        },
+        'typing': {
+          '0%': { width: '0%' },
+          '100%': { width: '100%' }
+        },
+        'blink': {
+          '0%, 100%': { 
+            borderColor: 'transparent'
+          },
+          '50%': { 
+            borderColor: 'white'
+          }
+        }
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+        'fade-in': 'fade-in 0.6s ease-out',
+        'fade-in-slow': 'fade-in 1s ease-out',
+        'slide-in-right': 'slide-in-right 0.5s ease-out',
+        'typing': 'typing 3.5s steps(40, end), blink .75s step-end infinite'
 			}
 		}
 	},
