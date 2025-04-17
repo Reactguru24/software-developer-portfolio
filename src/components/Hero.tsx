@@ -2,6 +2,7 @@
 import React from 'react';
 import { Button } from "@/components/ui/button";
 import { DownloadIcon } from '@/assets/icons';
+import { Link } from 'react-router-dom';
 
 const Hero = () => {
   return (
@@ -81,6 +82,11 @@ const Hero = () => {
                 <DownloadIcon className="mr-2 h-4 w-4" />
                 Download CV
               </Button>
+              <Link to="/dashboard">
+                <Button variant="outline" size="lg" className="border-portfolio-purple text-white hover:bg-portfolio-purple/20">
+                  Dashboard
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
