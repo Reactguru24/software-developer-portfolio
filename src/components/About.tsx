@@ -112,7 +112,7 @@ const About = () => {
                 <p className="text-gray-300"><span className="font-semibold text-white">Name:</span> Kelvin Walanda</p>
               </div>
               <div>
-                <p className="text-gray-300"><span className="font-semibold text-white">Email:</span> contact@kelvinwalanda.com</p>
+                <p className="text-gray-300"><span className="font-semibold text-white">Email:</span> kelviwalanda@gmail.com</p>
               </div>
               <div>
                 <p className="text-gray-300"><span className="font-semibold text-white">From:</span> Nairobi, Kenya</p>

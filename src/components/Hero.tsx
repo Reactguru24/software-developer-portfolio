@@ -8,10 +8,10 @@ const Hero = () => {
   return (
     <section id="home" className="min-h-screen pt-20 flex items-center relative overflow-hidden">
       {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat" 
-        style={{ 
-          backgroundImage: "url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80')",
+      <div
+        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80')",
           filter: "brightness(0.3)"
         }}
       ></div>
@@ -30,9 +30,9 @@ const Hero = () => {
           {/* Profile Image */}
           <div className="md:w-1/3 relative animate-fade-in">
             <div className="relative h-[320px] w-[320px] md:h-[400px] md:w-[400px] rounded-full overflow-hidden border-4 border-portfolio-purple/60 shadow-lg shadow-portfolio-purple/20">
-              <img 
-                src="/lovable-uploads/a75ad7e3-c6b1-4606-90ad-521ef6af0db8.png" 
-                alt="Kelvin Walanda" 
+              <img
+                src="/placeholder.svg"
+                alt="Kelvin Walanda"
                 className="object-cover object-center h-full w-full"
               />
               

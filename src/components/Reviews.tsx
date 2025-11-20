@@ -17,14 +17,14 @@ const reviews: Review[] = [
     id: 1,
     name: "Sarah Johnson",
     role: "Marketing Director",
-    company: "TechGrowth Ltd",
+    company: "ThriveWave Solution Ltd",
     avatar: "https://randomuser.me/api/portraits/women/44.jpg",
     content: "Kelvin created an outstanding website for our company that perfectly captures our brand identity. His technical expertise combined with an eye for design resulted in a site that not only looks great but performs exceptionally well.",
     rating: 5
   },
   {
     id: 2,
-    name: "Michael Rodriguez",
+    name: "Michael Opondo",
     role: "Startup Founder",
     company: "InnovateLabs",
     avatar: "https://randomuser.me/api/portraits/men/32.jpg",
@@ -33,7 +33,7 @@ const reviews: Review[] = [
   },
   {
     id: 3,
-    name: "Emily Chen",
+    name: "Emily Wekesa",
     role: "E-commerce Manager",
     company: "StyleHouse",
     avatar: "https://randomuser.me/api/portraits/women/26.jpg",

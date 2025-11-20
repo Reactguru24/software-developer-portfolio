@@ -70,7 +70,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Phone</h4>
-                  <p className="text-gray-400">+254 712 345 678</p>
+                  <p className="text-gray-400">+254 743664765</p>
                 </div>
               </div>
               
@@ -83,7 +83,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Email</h4>
-                  <p className="text-gray-400">contact@kelvinwalanda.com</p>
+                  <p className="text-gray-400">kelviwalanda@gmail.com</p>
                 </div>
               </div>
               

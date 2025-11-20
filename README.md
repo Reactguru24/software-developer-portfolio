@@ -1,73 +1,106 @@
-# Welcome to your Lovable project
+# Kelvin Walanda - Software Developer Portfolio
 
-## Project info
+A modern, responsive portfolio website showcasing the work and skills of Kelvin Walanda, a fullstack developer. Built with cutting-edge web technologies to deliver an exceptional user experience.
 
-**URL**: https://lovable.dev/projects/4c7e15e6-6ef0-4e1b-b0c7-8c5540a6e599
+## 🚀 Features
 
-## How can I edit this code?
+- **Responsive Design**: Optimized for all devices and screen sizes
+- **Interactive Hero Section**: Eye-catching introduction with animated elements
+- **About Section**: Personal background and professional summary
+- **Projects Showcase**: Display of key development projects with details
+- **Services Offered**: Overview of development services and expertise
+- **Client Reviews**: Testimonials and feedback section
+- **Contact Form**: Easy way for potential clients to get in touch
+- **Admin Dashboard**: Secure content management system for portfolio updates
+- **Dark Theme**: Modern dark color scheme with purple accents
+- **Smooth Animations**: CSS animations and transitions for enhanced UX
 
-There are several ways of editing your application.
+## 🛠️ Tech Stack
 
-**Use Lovable**
+- **Frontend Framework**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS with custom animations
+- **UI Components**: shadcn/ui (Radix UI primitives)
+- **Routing**: React Router DOM
+- **State Management**: React Query for server state
+- **Authentication**: Custom auth hook with admin access
+- **Icons**: Lucide React
+- **Forms**: React Hook Form with Zod validation
+- **Charts**: Recharts for data visualization
+- **Deployment**: Lovable platform
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/4c7e15e6-6ef0-4e1b-b0c7-8c5540a6e599) and start prompting.
+## 📦 Installation & Setup
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js (v16 or higher)
+- npm or yarn package manager
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Local Development
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. **Clone the repository**
+   ```bash
+   git clone <YOUR_GIT_URL>
+   cd software-developer-portfolio
+   ```
 
-Follow these steps:
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+4. **Open your browser**
+   
+   Navigate to `http://localhost:5173` to view the application.
 
-# Step 3: Install the necessary dependencies.
-npm i
+### Available Scripts
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Build for production
+- `npm run build:dev` - Build for development
+- `npm run lint` - Run ESLint for code quality
+- `npm run preview` - Preview production build locally
+
+## 🎯 Usage
+
+### For Visitors
+- Browse through the portfolio sections to learn about Kelvin's work
+- View project details and contact information
+- Download CV or get in touch via the contact form
+
+### For Admin (Content Management)
+- Navigate to `/dashboard` for login
+- Manage projects, services, reviews, and profile information
+- Upload images and update content dynamically
+
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── ui/             # shadcn/ui components
+│   ├── dashboard/      # Admin dashboard components
+│   └── ...             # Page-specific components
+├── pages/              # Route components
+├── hooks/              # Custom React hooks
+├── lib/                # Utility functions
+└── assets/             # Static assets and icons
 ```
 
-**Edit a file directly in GitHub**
+## 🤝 Contributing
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This is a personal portfolio project. For suggestions or improvements, please reach out via the contact form on the website.
 
-**Use GitHub Codespaces**
+## 📄 License
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+This project is private and proprietary.
 
-## What technologies are used for this project?
+---
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/4c7e15e6-6ef0-4e1b-b0c7-8c5540a6e599) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+**Built  by Kelvin Walanda**

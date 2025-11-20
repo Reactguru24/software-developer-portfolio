@@ -123,15 +123,6 @@ const Projects = () => {
               Fullstack
             </Button>
           </div>
-        </div>
-
-        {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredProjects.map((project) => (
-            <div 
-              key={project.id} 
-              className="bg-secondary rounded-xl overflow-hidden hover:transform hover:scale-[1.02] transition-all duration-300"
-            >
               {/* Project Image */}
               <div className="relative h-48 overflow-hidden">
                 <img 
