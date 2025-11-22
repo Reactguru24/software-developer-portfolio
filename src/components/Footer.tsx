@@ -28,7 +28,7 @@ const Footer = () => {
           {/* Social Media Icons */}
           <div className="flex gap-4">
             <a 
-              href="https://github.com/kelvinwalanda" 
+              href="https://github.com/Reactguru24" 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-secondary hover:bg-portfolio-purple p-2 rounded-full transition-colors"

@@ -16,17 +16,24 @@ interface TechStackItem {
 const frontendSkills: SkillItem[] = [
   { name: "React", level: 90 },
   { name: "JavaScript", level: 95 },
-  { name: "HTML/CSS", level: 90 },
   { name: "TypeScript", level: 85 },
+  { name: "Vue.js", level: 80 },
+  { name: "Next.js", level: 85 },
+  { name: "HTML/CSS", level: 90 },
   { name: "Tailwind", level: 90 },
+  { name: "Bootstrap", level: 85 },
+ 
 ];
 
 const backendSkills: SkillItem[] = [
   { name: "Node.js", level: 85 },
   { name: "Python", level: 80 },
-  { name: "MongoDB", level: 85 },
-  { name: "PostgreSQL", level: 75 },
+  { name: "PHP", level: 70 },
+    { name: "Golang", level: 60 },
   { name: "Firebase", level: 80 },
+   { name: "MongoDB", level: 85 },
+  { name: "MySQL", level: 80 },
+  { name: "SQLite", level: 75 },
 ];
 
 const techStack: TechStackItem[] = [
@@ -84,7 +91,7 @@ const About = () => {
             <div className="relative">
               <div className="w-full h-full absolute -left-4 -top-4 border-2 border-portfolio-purple rounded-xl"></div>
               <img 
-                src="https://images.unsplash.com/photo-1537511446984-935f663eb1f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                src="public/lovable-uploads/download.jpeg" 
                 alt="Kelvin Walanda" 
                 className="w-full rounded-xl object-cover relative z-10"
                 style={{ height: "400px" }} 
@@ -96,7 +103,7 @@ const About = () => {
           <div className="lg:w-2/3">
             <h3 className="text-2xl font-bold mb-4">Fullstack Developer Based in Nairobi, Kenya</h3>
             <p className="text-gray-300 mb-6">
-              I am Kelvin Walanda, a passionate fullstack developer with over 5 years of experience creating web applications 
+              I am Kelvin Walanda, a passionate fullstack developer with over 3 years of experience creating web applications 
               that deliver exceptional value. My journey in web development began with a fascination for creating 
               digital experiences that solve real-world problems.
             </p>

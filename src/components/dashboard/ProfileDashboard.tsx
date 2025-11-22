@@ -18,7 +18,7 @@ const ProfileDashboard = () => {
   const [profile, setProfile] = useState<Profile>({
     name: "Kelvin Walanda",
     title: "FULLSTACK DEVELOPER",
-    profileImage: "/lovable-uploads/a75ad7e3-c6b1-4606-90ad-521ef6af0db8.png",
+    profileImage: "public/lovable-uploads/profile.jpeg",
     bio: "I craft responsive websites and web applications that deliver exceptional user experiences. Specializing in both frontend and backend development to create complete, scalable solutions.",
     cvLink: "#",
     tagline: "Building extraordinary web experiences"

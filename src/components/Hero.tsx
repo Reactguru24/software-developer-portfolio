@@ -78,15 +78,19 @@ const Hero = () => {
               <Button size="lg" className="bg-portfolio-purple hover:bg-portfolio-darkpurple text-white">
                 View My Work
               </Button>
-              <Button variant="outline" size="lg" className="border-portfolio-purple text-white hover:bg-portfolio-purple/20">
+              <a
+                href="/kelvinwalanda_cv.pdf"
+                download="Kelvin_Walanda_CV.pdf"
+                className="inline-flex items-center justify-center rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-portfolio-purple bg-transparent hover:bg-portfolio-purple/20 h-11 px-8 py-2 text-white"
+              >
                 <DownloadIcon className="mr-2 h-4 w-4" />
                 Download CV
-              </Button>
-              <Link to="/dashboard">
+              </a>
+              {/* <Link to="/dashboard">
                 <Button variant="outline" size="lg" className="border-portfolio-purple text-white hover:bg-portfolio-purple/20">
                   Dashboard
                 </Button>
-              </Link>
+              </Link> */}
             </div>
           </div>
         </div>

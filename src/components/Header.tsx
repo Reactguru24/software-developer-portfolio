@@ -54,7 +54,7 @@ const Header = () => {
 
         {/* Social Icons */}
         <div className="hidden md:flex items-center gap-4">
-          <a href="https://github.com/kelvinwalanda" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white transition-colors">
+          <a href="https://github.com/Reactguru24" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white transition-colors">
             <GithubIcon className="w-5 h-5" />
           </a>
           <a href="https://linkedin.com/in/kelvinwalanda" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white transition-colors">
@@ -91,7 +91,7 @@ const Header = () => {
               </a>
             ))}
             <div className="flex gap-4 mt-4 justify-center">
-              <a href="https://github.com/kelvinwalanda" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white transition-colors">
+              <a href="https://github.com/Reactguru24" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white transition-colors">
                 <GithubIcon className="w-5 h-5" />
               </a>
               <a href="https://linkedin.com/in/kelvinwalanda" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white transition-colors">

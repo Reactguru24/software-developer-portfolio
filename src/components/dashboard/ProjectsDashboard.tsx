@@ -34,7 +34,7 @@ const initialProjects: Project[] = [
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80",
     category: 'fullstack',
     tags: ['React', 'Node.js', 'MongoDB', 'Express'],
-    githubUrl: 'https://github.com/kelvinwalanda/ecommerce-platform',
+    githubUrl: 'https://github.com/Reactguru24/ecommerce-platform',
     liveUrl: 'https://ecommerce-demo.kelvinwalanda.com'
   },
   {
@@ -44,7 +44,7 @@ const initialProjects: Project[] = [
     image: "https://images.unsplash.com/photo-1579621970588-a35d0e7ab9b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     category: 'fullstack',
     tags: ['React', 'Firebase', 'Chart.js'],
-    githubUrl: 'https://github.com/kelvinwalanda/finance-tracker',
+    githubUrl: 'https://github.com/Reactguru24/finance-tracker',
     liveUrl: 'https://finance-tracker.kelvinwalanda.com'
   },
 ];

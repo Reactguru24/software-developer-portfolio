@@ -85,16 +85,9 @@ const Reviews = () => {
               <p className="text-gray-300 mb-6 italic">"{review.content}"</p>
               
               {/* Reviewer */}
-              <div className="flex items-center">
-                <img 
-                  src={review.avatar} 
-                  alt={review.name} 
-                  className="w-12 h-12 rounded-full object-cover mr-4"
-                />
-                <div>
-                  <h4 className="font-bold">{review.name}</h4>
-                  <p className="text-sm text-gray-400">{review.role}{review.company ? `, ${review.company}` : ''}</p>
-                </div>
+              <div>
+                <h4 className="font-bold">{review.name}</h4>
+                <p className="text-sm text-gray-400">{review.role}{review.company ? `, ${review.company}` : ''}</p>
               </div>
             </div>
           ))}
@@ -117,15 +110,15 @@ const Reviews = () => {
         {/* Stats */}
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8">
           <div className="text-center">
-            <div className="text-4xl font-bold text-portfolio-purple mb-2">50+</div>
+            <div className="text-4xl font-bold text-portfolio-purple mb-2">20+</div>
             <p className="text-gray-400">Projects Completed</p>
           </div>
           <div className="text-center">
-            <div className="text-4xl font-bold text-portfolio-purple mb-2">30+</div>
+            <div className="text-4xl font-bold text-portfolio-purple mb-2">15+</div>
             <p className="text-gray-400">Happy Clients</p>
           </div>
           <div className="text-center">
-            <div className="text-4xl font-bold text-portfolio-purple mb-2">5+</div>
+            <div className="text-4xl font-bold text-portfolio-purple mb-2">3+</div>
             <p className="text-gray-400">Years Experience</p>
           </div>
           <div className="text-center">
