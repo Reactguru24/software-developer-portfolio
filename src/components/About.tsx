@@ -91,7 +91,7 @@ const About = () => {
             <div className="relative">
               <div className="w-full h-full absolute -left-4 -top-4 border-2 border-portfolio-purple rounded-xl"></div>
               <img 
-                src="public/lovable-uploads/download.jpeg" 
+                src="/lovable-uploads/download.jpeg" 
                 alt="Kelvin Walanda" 
                 className="w-full rounded-xl object-cover relative z-10"
                 style={{ height: "400px" }} 
