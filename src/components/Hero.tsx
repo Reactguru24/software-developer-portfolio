@@ -31,7 +31,7 @@ const Hero = () => {
           <div className="md:w-1/3 relative animate-fade-in">
             <div className="relative h-[320px] w-[320px] md:h-[400px] md:w-[400px] rounded-full overflow-hidden border-4 border-portfolio-purple/60 shadow-lg shadow-portfolio-purple/20">
               <img
-                src="/placeholder.svg"
+                src="/lovable-uploads/profile.jpeg"
                 alt="Kelvin Walanda"
                 className="object-cover object-center h-full w-full"
               />
